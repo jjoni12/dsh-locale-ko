@@ -282,6 +282,19 @@
     "Tool execution hosts": "도구 실행 호스트",
     "Windows computer use provider": "Windows 컴퓨터 사용 제공자",
     "Working directory context": "작업 디렉터리 컨텍스트",
-    "macOS computer use provider": "macOS 컴퓨터 사용 제공자"
+    "macOS computer use provider": "macOS 컴퓨터 사용 제공자",
+    "Code viewer": "코드 뷰어",
+    "Display read-only source code with syntax highlighting, in-file search, and copy controls.": "읽기 전용 소스 코드를 구문 강조, 파일 내 찾기, 복사 기능과 함께 표시합니다.",
+    "Progress updates": "진행 상황 업데이트",
+    "Install and open official connectors from the Connectors group in Plugins, or add custom MCP servers.": "플러그인의 커넥터 그룹에서 공식 커넥터를 설치하고 열거나, 사용자 지정 MCP 서버를 추가합니다.",
+    "Add a folder on a registered host as a workspace, so its Sessions run their tool calls there.": "등록된 호스트의 폴더를 워크스페이스로 추가해 그곳에서 세션의 도구 호출을 실행합니다.",
+    "Shows a Session's change requests in the Session panel.": "세션 패널에 세션의 변경 요청을 표시합니다.",
+    "Worktree option": "워크트리 옵션",
+    "Lets a new Session start in a Git worktree, shows the worktree's creation and restoration in the conversation, and adds the worktree settings.": "새 세션을 Git 워크트리에서 시작할 수 있게 하고, 대화에 워크트리 생성과 복원 과정을 표시하며, 워크트리 설정을 추가합니다.",
+    "Limit a Session's tool calls to the execution hosts added for it, and let the model switch among them.": "세션의 도구 호출을 세션에 추가된 실행 호스트로 제한하고, 모델이 그 사이에서 전환할 수 있게 합니다.",
+    "Auxiliary models": "보조 모델",
+    "Auxiliary task model": "보조 작업 모델",
+    "Session environment directories": "세션 환경 디렉터리",
+    "Keep a session's other directories in step with the saved environment it follows, let workspace-write modify files under them, and list them for the model.": "세션이 따르는 저장된 환경에 맞춰 세션의 다른 디렉터리를 동기화하고, 워크스페이스 쓰기 권한으로 그 아래 파일을 수정할 수 있게 하며, 모델에 그 목록을 제공합니다."
   }
 }
