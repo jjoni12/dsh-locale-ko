@@ -460,7 +460,7 @@
     "context.tools": "도구 정의",
     "context.messages": "메시지",
     "settings.enter.title": "실행 중 보내기 동작",
-    "settings.enter.description": "에이전트가 실행 중일 때 Enter와 보내기 버튼의 동작입니다. Cmd/Ctrl+Enter는 다른 동작을 합니다",
+    "settings.enter.description": "에이전트가 실행 중일 때는 보내기 버튼이 이 동작을 하며, 입력창이 접혀 있을 때 Enter도 이 동작을 합니다. Cmd/Ctrl+Enter는 다른 동작을 합니다",
     "settings.enter.queue": "대기열에 추가",
     "settings.enter.steer": "즉시 전달",
     "hero.headline": "미지의 세계로",
@@ -853,7 +853,13 @@
     "tool.autoReviewStoppedNotExecutedReason": "Auto 모드가 이 호출은 허용했지만 같은 응답의 다른 호출을 거부해서 도구를 실행하지 않았습니다. {reason}",
     "tool.autoReviewUserRejectedNotExecuted": "자동 승인이 실행되지 않아 사용자가 이 호출을 거부했으므로 도구를 실행하지 않았습니다. 이유: {cause}",
     "tool.autoReviewFailedNotExecuted": "자동 승인이 이 호출을 확인하지 못해 도구를 실행하지 않았습니다. 이유: {cause}",
-    "tool.autoReviewCauseFallback": "알 수 없는 사유"
+    "tool.autoReviewCauseFallback": "알 수 없는 사유",
+    "input.expandComposer": "입력창 펼치기",
+    "input.collapseComposer": "입력창 접기",
+    "input.expandComposerHint": "입력창 펼치기 (Enter로 줄 바꿈, Cmd/Ctrl+Enter로 보내기)",
+    "input.collapseComposerHint": "입력창 접기 (Enter로 보내기)",
+    "shortcut.sendCollapsed": "보내기 (입력창이 접혀 있을 때)",
+    "tool.webSearch.conversationImage": "이 대화의 이미지"
   },
   "workflowRun": {
     "run.title": "{name}",
@@ -1300,7 +1306,16 @@
     "installationDirectory.title": "이 워크스페이스는 다른 위치를 권장합니다",
     "installationDirectory.folderTitle": "이 폴더는 다른 위치를 권장합니다",
     "installationDirectory.body": "선택한 폴더가 DSH 설치 디렉터리 안에 있습니다. DSH를 업데이트하면 설치 디렉터리 전체가 교체되어, 여기에 저장한 파일을 잃을 수 있습니다.",
-    "installationDirectory.proceed": "그래도 추가"
+    "installationDirectory.proceed": "그래도 추가",
+    "menu.deleteSession": "삭제",
+    "deleteSession.confirm.title": "이 세션을 삭제할까요?",
+    "deleteSession.confirm.desc": "“{title}”이(가) 영구적으로 삭제되며 되돌릴 수 없습니다. 이 세션에 연결된 서브에이전트 세션, 사이드 대화, 예약된 작업도 함께 삭제됩니다.",
+    "deleteSession.confirm.action": "삭제",
+    "deleteSideConversation.confirm.title": "이 사이드 대화를 삭제할까요?",
+    "deleteSideConversation.confirm.desc": "“{title}”이(가) 영구적으로 삭제되며 되돌릴 수 없습니다. 이 대화의 서브에이전트 세션과 연결된 예약된 작업도 함께 삭제됩니다. 이 대화가 시작된 메인 대화는 영향을 받지 않습니다.",
+    "toast.sessionDeleted": "삭제했습니다",
+    "toast.sessionDeleteBusy": "삭제하지 못했습니다. 이 세션이 아직 사용 중입니다. 잠시 후 다시 시도하세요.",
+    "toast.sessionDeleteFailed": "삭제하지 못했습니다. 다시 시도하세요."
   },
   "goal": {
     "phase.active": "진행 중인 목표",
@@ -1900,7 +1915,7 @@
     "providerDeepSeekFetch": "DeepSeek Fetch API",
     "providerMissing": "{id} (로드되지 않음)",
     "providerAuto": "자동",
-    "searchAutoHint": "대화에 쓰는 모델을 따릅니다. DeepSeek 모델은 검색마다 요금이 붙지 않는 DeepSeek 서버 측 검색을 쓰고, 다른 모델은 DeepSeek Search API를 씁니다.",
+    "searchAutoHint": "DeepSeek Search API를 사용합니다. 요금이 부과되며, 요금 청구 방식에서 고른 계정이나 API 키로 결제됩니다.",
     "providersFailed": "모든 옵션을 불러오지 못했습니다",
     "retry": "다시 시도",
     "pluginProviderHint": "이 제공업체는 해당 플러그인의 설정에서 구성하세요.",
@@ -2526,7 +2541,8 @@
     "dock.drop.bottom": "아래쪽에 나누기",
     "tab.guide.title": "시작",
     "tab.unavailable": "아직 이 종류의 내용을 볼 수 있는 기능이 없습니다.",
-    "tab.guide.more": "도구 더 보기"
+    "tab.guide.more": "도구 더 보기",
+    "dock.unsavedTab": "저장하지 않은 변경 사항"
   },
   "secretMask": {
     "secret.reveal": "비밀 값 보기",
@@ -3265,7 +3281,19 @@
     "error.notText": "아직 이 파일 형식은 미리 볼 수 없습니다.",
     "error.notRegularFile": "일반 파일이 아니라 표시할 내용이 없습니다.",
     "error.unavailable": "읽지 못했습니다: {message}",
-    "retry": "다시 시도"
+    "retry": "다시 시도",
+    "unsavedTitle": "저장하지 않은 변경 사항",
+    "unsavedMessage": "이 파일의 저장하지 않은 변경 사항은 버리면 사라집니다.",
+    "unsavedDiscard": "버리기",
+    "unsavedCancel": "취소",
+    "error.saveFailed": "저장하지 못했습니다: {message}",
+    "error.editTooLarge": "{limit} 한도를 넘는 파일은 편집하거나 저장할 수 없습니다.",
+    "error.notUtf8": "UTF-8 텍스트 파일이 아니어서 편집할 수 없습니다.",
+    "conflictNotice": "디스크의 파일이 변경되었습니다",
+    "conflictDeleted": "디스크의 파일이 삭제되었습니다",
+    "forceSave": "강제 저장",
+    "forceSaveModifiedMessage": "강제로 저장하면 디스크에서 변경된 내용을 덮어씁니다.",
+    "forceSaveDeletedMessage": "강제로 저장하면 현재 내용으로 파일을 다시 만듭니다."
   },
   "documentMarkdown": {
     "viewer.label": "Markdown",
@@ -5863,7 +5891,8 @@
     "archive.confirm.other.other": "기타 작업 {n}개 ({kind})",
     "archive.confirm.listSeparator": ", ",
     "archive.confirm.action": "중지하고 보관",
-    "archive.confirm.pending": "중지하고 보관하는 중…"
+    "archive.confirm.pending": "중지하고 보관하는 중…",
+    "menu.delete": "삭제"
   },
   "imConnector": {
     "panel": "봇",
@@ -6145,7 +6174,11 @@
     "matchCount": "{total}개 중 {current}개",
     "noResults": "결과 없음",
     "partial": "불러온 내용에서만 검색합니다",
-    "highlightFailed": "구문 강조를 불러오지 못했습니다."
+    "highlightFailed": "구문 강조를 불러오지 못했습니다.",
+    "edit": "편집",
+    "save": "저장",
+    "saving": "저장 중...",
+    "exitEdit": "편집 모드 종료"
   },
   "execHost": {
     "label": "이 컴퓨터",
